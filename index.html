@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIF PORTO</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <aside id="sidebar" class="sidebar">
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-item">Página Inicial</a>
+            <a href="#quem-somos" class="sidebar-item">Quem Somos?</a>
+            <a href="#" class="sidebar-item">Eventos</a>
+            <a href="#contacto" class="sidebar-item">Contato</a>
+            <a href="#pray" class="sidebar-item">Pedidos de Oração</a>
+            <a href="#" class="sidebar-item">Pagamentos</a>
+            <a href="localizacao.html" class="sidebar-item">Localização</a>
+        </nav>
+    </aside>
+
+    <header class="header">
+        <nav class="nav-menu">
+            <button id="menu-btn" class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <img src="img/logo.png" alt="Logo da MIF PORTO" class="logo">
+            
+            <!-- Novo container para o botão de login e o botão de doação -->
+            <div class="header-actions">
+                <!-- Botão de Login/Registro -->
+                <a href="registro.html" class="login-btn">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+                
+                <!-- Botão de Doação -->
+                <a href="oferta.html" class="donate-btn">Oferte ao Senhor</a>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+
+        <section class="events-section">
+            <div class="events-posters">
+                <!-- Poster lateral esquerdo -->
+                <img class="poster-item side" src="img/1.jpeg" alt="Poster de evento lateral esquerdo">
+                
+                <!-- Poster central em destaque -->
+                <img class="poster-item main" src="img/3.jpeg" alt="Poster de evento principal">
+                
+                <!-- Poster lateral direito -->
+                <img class="poster-item side" src="img/4.jpeg" alt="Poster de evento lateral direito">
+            </div>
+        </section>
+
+        <section class="welcome-section">
+            <h1 class="welcome-title">Bem-Vindo ao MIF PORTO</h1>
+            <p class="welcome-text">
+                Seja bem-vindo à nossa família!
+Aqui, a presença de Deus se manifesta em cada encontro, e 
+celebramos a vida com alegria e propósito. Convidamos você a se juntar a nós,
+ a participar dos nossos eventos e a descobrir a beleza de viver em fé e comunidade. 
+ Estamos à sua espera de braços abertos para partilhar momentos de louvor, oração e crescimento espiritual.
+            </p>
+        </section>
+
+        <section class="schedule-section">
+            <h2>Cultos</h2>
+            <div class="culto-card-container">
+        
+                <div class="culto-card">
+                    <img src="img/1.jpeg" alt="Banner do Culto de Domingo" class="culto-banner">
+                    <div class="culto-info">
+                        <h3 class="culto-dia">Domingo</h3>
+                        <p class="culto-horario">10:00h</p>
+                        <p class="culto-tema">Domingo de Celebração</p>
+                    </div>
+                </div>
+        
+                <div class="culto-card">
+                    <img src="img/2.jpeg" alt="Banner do Culto de Terça" class="culto-banner">
+                    <div class="culto-info">
+                        <h3 class="culto-dia">Terça-Feira</h3>
+                        <p class="culto-horario">19:30h</p>
+                        <p class="culto-tema">A Benção do Senhor</p>
+                    </div>
+                </div>
+        
+                <div class="culto-card">
+                    <img src="img/3.jpeg" alt="Banner do Culto de Sexta" class="culto-banner">
+                    <div class="culto-info">
+                        <h3 class="culto-dia">Sexta-Feira</h3>
+                        <p class="culto-horario">19:30h</p>
+                        <p class="culto-tema">Clínica do Destino</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="prayer-request-section" id="pray">
+            <h2>Preciso de Oração</h2>
+            <div class="prayer-intro-text">
+                Compartilhe seus pedidos de oração conosco. Sua fé move montanhas!
+            </div>
+            <form id="prayer-form">
+                <label for="name">Seu Nome</label>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+                
+                <label for="request">Seu Pedido</label>
+                <textarea id="request" name="request" rows="5" placeholder="Compartilhe seu pedido de oração" required></textarea>
+                
+                <button type="submit" class="submit-btn">Enviar Pedido</button>
+            </form>
+        </section>
+        
+        <section class="about-us-section fade-in-section" id="quem-somos">
+            <h2 class="section-title">Quem Somos</h2>
+            <div class="about-us-content">
+                <p>A MIF Porto (Ministério Internacional da Fé - Porto) é uma igreja fundada em 2021 com a missão de ser um lar espiritual para todos. Somos dirigidos pelos pastores da casa, Gaio Jacinto e Áurea Jacinto, que lideram a nossa comunidade com paixão e dedicação.</p>
+                <p>Acreditamos que a fé é um caminho de crescimento contínuo, e o nosso maior objetivo é criar um ambiente acolhedor onde cada pessoa possa encontrar o seu lugar, fortalecer a sua fé e caminhar em comunhão. Seja bem-vindo à nossa família, onde a presença de Deus se manifesta em cada encontro.</p>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer class="footer" id="contacto">
+        <div class="footer-content">
+            <p class="address">
+                <strong class="footer-heading">Endereço:</strong><br>
+                Rua do Campo Lindo, 390<br>
+                4200-144 Porto, Portugal
+            </p>
+            <div class="social-media">
+                <strong class="footer-heading">Redes Sociais:</strong><br>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/1CRjRPqcg3/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.youtube.com/@mifporto" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p class="contact">
+                <strong class="footer-heading">Contactos:</strong><br>
+                <a href="mailto:info@mifporto.pt">info@mifporto.pt</a><br>
+                +351 912 345 678
+            </p>
+        </div>
+        <p>&copy; 2024 MIF PORTO. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

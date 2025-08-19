@@ -1,0 +1,512 @@
+/* ======================================
+    Estilos Globais e Variáveis de Cores
+    ======================================
+*/
+
+/* Paleta de Cores e Variáveis (ROOT) */
+:root {
+    /* Laranja normal (claro) */
+    --orange-light: #FFA500; 
+    /* Laranja vivo (carregado) */
+    --orange-vivid: #FF6600; 
+    /* Laranja normal para o footer */
+    --orange-normal: #FF8C00;
+    
+    --light-text: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --dark-text: #333;
+}
+
+/* Estilo do corpo da página (BODY) */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* Gradiente de três cores */
+    background: linear-gradient(
+        to bottom,
+        var(--orange-light),
+        var(--orange-vivid),
+        var(--orange-light)
+    );
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--light-text);
+}
+
+
+/* ======================================
+    Header e Navegação Principal
+    ======================================
+*/
+/* Estilo do header (geral) */
+.header {
+    background: transparent;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Estilo da navegação no header */
+.nav-menu {
+    display: flex;
+    justify-content: space-between; /* Distribui o espaço entre os itens */
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+/* Estilo do botão de menu hambúrguer */
+.menu-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    /* Certifica que o botão fique na posição padrão do flexbox */
+    position: static;
+}
+
+/* Posicionamento da logo */
+.logo {
+    height: 60px;
+    /* A propriedade `margin: auto` com flexbox centraliza o item */
+    margin: 0 auto;
+}
+
+/* Novo container para os botões do canto superior direito */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Estilo para o botão de Login/Registro (ícone) */
+.login-btn {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+/* Efeito no hover do ícone */
+.login-btn:hover {
+    color: #333;
+}
+
+/* Estilo para o botão de Doação */
+.donate-btn {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 0px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.donate-btn:hover {
+    background-color: #ff9900f3; 
+    color: #333;
+}
+
+
+/* ======================================
+    Sidebar (Barra Lateral)
+    ======================================
+*/
+
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 10;
+    top: 60px;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.85); 
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    z-index: 100;
+    
+}
+
+/* Estado da sidebar quando aberta */
+.sidebar.open {
+    width: 250px;
+}
+
+/* Navegação interna da sidebar */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilo para os itens de navegação */
+.sidebar-item {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+/* Estilo para o estado "hover" e "focus" */
+.sidebar-item:hover,
+.sidebar-item:focus {
+    color: var(--orange-vivid);
+    background-color: transparent;
+}
+
+/* Botão para fechar a sidebar */
+.close-btn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Estilos para a seção de eventos com destaque */
+
+.events-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    background-color: transparent; /* Allows the body gradient to show through */
+}
+
+.events-posters {
+    display: flex;
+    align-items: center; /* Aligns items vertically */
+    justify-content: center;
+    gap: 20px;
+}
+
+.poster-item {
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+    transition: all 0.5s ease-in-out;
+}
+
+/* Tamanho e estilo para os posters laterais */
+.poster-item.side {
+    width: 250px;
+    height: 350px;
+    transform: scale(0.9); /* Makes the side posters slightly smaller */
+    filter: brightness(0.8); /* Reduces the brightness to give a subtle effect */
+}
+
+/* Tamanho e estilo para o poster central (destaque) */
+.poster-item.main {
+    width: 350px;
+    height: 450px;
+    transform: scale(1); /* Ensures the main poster is at full size */
+    z-index: 10; /* Brings the central poster to the front */
+}
+
+/* Seção de boas-vindas */
+.welcome-section {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: transparent; /* Allows the body gradient to show through */
+}
+
+.welcome-section h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3em;
+    font-weight: 700;
+    color: var(--dark-text); /* Use a cor do texto escuro */
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+/* ======================================
+    Seções de Conteúdo (Geral)
+    ======================================
+*/
+
+/* Estilo para as seções de conteúdo */
+.welcome-section, .schedule-section, .prayer-request-section, .about-us-section {
+    padding: 20px;
+    margin: 20px auto;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    color: var(--dark-text);
+    max-width: 90%;
+}
+
+.section-title {
+    font-size: 2.5em;
+    color: var(--orange-vivid);
+    margin-bottom: 25px;
+}
+
+/* ======================================
+    Seção de Cultos
+    ======================================
+*/
+
+/* Estilo para o container dos cartões */
+.culto-card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Estilo para cada cartão de culto */
+.culto-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.culto-card:hover {
+    /* Efeito de "levantar" o cartão */
+    transform: translateY(-5px);
+    
+    /* Aumenta a intensidade da sombra */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+}
+
+/* Estilo para os banners */
+.culto-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Estilo para a área de informações do culto */
+.culto-info {
+    padding: 15px;
+}
+
+/* Estilo para o dia do culto */
+.culto-dia {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--orange-vivid);
+    margin: 0 0 5px 0;
+}
+
+/* Estilo para o horário */
+.culto-horario {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--dark-text);
+    margin: 0 0 10px 0;
+}
+
+/* Estilo para o tema */
+.culto-tema {
+    font-size: 1em;
+    font-style: italic;
+    color: #666;
+    margin: 0;
+}
+
+
+/* ======================================
+    Seção de Pedido de Oração
+    ======================================
+*/
+
+.prayer-request-section {
+    padding: 40px;
+    margin: 40px auto;
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: center;
+}
+
+.prayer-request-section h2 {
+    font-size: 2.2em;
+    color: var(--orange-vivid);
+    margin-bottom: 20px;
+}
+
+.prayer-intro-text {
+    font-size: 1.1em;
+    color: var(--dark-text);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Estilo para o formulário */
+#prayer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilo para os labels */
+#prayer-form label {
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Estilo para os campos de input e textarea */
+#prayer-form input,
+#prayer-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1.1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #f9f9f9;
+}
+
+#prayer-form input::placeholder,
+#prayer-form textarea::placeholder {
+    color: #aaa;
+}
+
+/* Efeito de foco nos campos */
+#prayer-form input:focus,
+#prayer-form textarea:focus {
+    border-color: var(--orange-vivid);
+    box-shadow: 0 0 5px rgba(255, 102, 0, 0.5);
+    background-color: #fff;
+    outline: none;
+}
+
+/* Estilo para o botão de envio */
+.submit-btn {
+    background-color: var(--orange-vivid);
+    color: white;
+    padding: 12px 25px; /* Tamanho ajustado, como você pediu */
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    max-width: 250px;
+    align-self: center;
+}
+
+.submit-btn:hover {
+    background-color: var(--orange-normal);
+    transform: translateY(-1px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+
+/* ======================================
+    Footer
+    ======================================
+*/
+
+/* Estilo para o footer */
+.footer {
+    background-color: var(--orange-normal);
+    color: var(--light-text);
+    padding: 20px;
+    text-align: left; /* Alinha o conteúdo à esquerda */
+}
+
+/* Links do footer */
+.footer a {
+    color: var(--light-text);
+    text-decoration: none;
+    margin-right: 15px; /* Adiciona espaçamento entre os links */
+}
+
+/* Mudar a cor no hover para melhor usabilidade */
+.footer a:hover {
+    color: var(--dark-text); /* Cor mais escura no hover */
+}
+
+
+
+/* ======================================
+    Media Queries (Layout Responsivo)
+    ======================================
+*/
+
+@media (min-width: 768px) {
+    .culto-card-container {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .culto-card {
+        flex: 1 1 30%;
+        max-width: 350px;
+    }
+}
+
+/* ======================================
+    Estilos Globais e Variáveis de Cores
+    ======================================
+*/
+
+/* Paleta de Cores e Variáveis (ROOT) */
+:root {
+    /* Laranja normal (claro) */
+    --orange-light: #FFA500; 
+    /* Laranja vivo (carregado) */
+    --orange-vivid: #FF6600; 
+    /* Laranja normal para o footer */
+    --orange-normal: #FF8C00;
+    
+    --light-text: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --dark-text: #333;
+}
+
+/* Estilo do corpo da página (BODY) */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* Gradiente de três cores */
+    background: linear-gradient(
+        to bottom,
+        var(--orange-light),
+        var(--orange-vivid),
+        var(--orange-light)
+    );
+    
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--light-text); /* Cor branca para o texto geral */
+}
+
+/* ======================================
+    Estilo Específico para a Página de Oferta
+    (Sobrescreve a cor do texto para o conteúdo)
+    ======================================
+*/
+.oferta-main {
+    color: var(--dark-text);
+}
+
